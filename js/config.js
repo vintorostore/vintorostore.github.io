@@ -10,4 +10,112 @@ const CONFIG = {
   ORDER_PREFIX: "VT",
   SHAPE_BY_CATEGORY: { shirts: "shirt", tshirts: "tshirt", pants: "pants", jackets: "jacket", accessories: "belt" },
   PLACEHOLDER_COLORS: ["#1E2A33", "#14B8A6", "#2A2A31", "#3B3428", "#0F8F81", "#24242B", "#17171D"],
+  // شكل الكلمة المميّزة (*كلمة*) في العناوين، وشكل كود الخصم
+  HIGHLIGHT: { hero: "<span class=\"silver-text\">$1</span>", banner: "$1", code: "<span class=\"code\">$1</span>" },
+  // النصوص الأصلية للموقع — لوحة التحكم ← محتوى الموقع بتبدأ منها
+  CONTENT_DEFAULTS: {
+  "announce": {
+    "show": true,
+    "ar": "",
+    "en": ""
+  },
+  "hero": {
+    "eyebrow": {
+      "ar": "كوليكشن شتاء 2026",
+      "en": "Winter 2026 collection"
+    },
+    "title": {
+      "ar": "البس *بثقة*\nوامشي بقوة",
+      "en": "Dress with *confidence*\nand walk with strength"
+    },
+    "subtitle": {
+      "ar": "قمصان وجواكت وبناطيل بقصّات مظبوطة وخامات تقيلة، معمولة لراجل عارف هو عايز إيه.",
+      "en": "Shirts, jackets and trousers with sharp cuts and heavyweight fabrics — made for a man who knows what he wants."
+    },
+    "btn1": {
+      "ar": "تسوّق دلوقتي",
+      "en": "Shop now",
+      "link": "shop.html"
+    },
+    "btn2": {
+      "ar": "كوليكشن الجواكت",
+      "en": "Jackets collection",
+      "link": "shop.html?cat=jackets"
+    },
+    "image": ""
+  },
+  "banner": {
+    "show": true,
+    "eyebrow": {
+      "ar": "عرض لفترة محدودة",
+      "en": "Limited-time offer"
+    },
+    "title": {
+      "ar": "كوليكشن الجواكت الجديد وصل",
+      "en": "The new jackets collection has arrived"
+    },
+    "text": {
+      "ar": "جواكت جلد وبليزرات صوف بقصّات حديثة. استخدم كود {code} وخد خصم 10% على طلبك.",
+      "en": "Leather jackets and wool blazers in modern cuts. Use code {code} for 10% off your order."
+    },
+    "code": "VINTORO10",
+    "btn": {
+      "ar": "اكتشف الجواكت",
+      "en": "Discover jackets",
+      "link": "shop.html?cat=jackets"
+    },
+    "image": ""
+  },
+  "testimonials": {
+    "show": true,
+    "items": [
+      {
+        "text": {
+          "ar": "القميص خامته تقيلة والقصّة مظبوطة جدًا، أحسن من براندات أغلى بكتير.",
+          "en": "The shirt is heavyweight and the cut is spot on — better than far pricier brands."
+        },
+        "name": {
+          "ar": "اسم العميل",
+          "en": "Customer name"
+        }
+      },
+      {
+        "text": {
+          "ar": "الجاكيت الجلد وصل في يومين والتغليف محترم، وشكله على الطبيعة أحلى من الصور.",
+          "en": "The leather jacket arrived in two days, nicely packaged, and looks better in person."
+        },
+        "name": {
+          "ar": "اسم العميل",
+          "en": "Customer name"
+        }
+      },
+      {
+        "text": {
+          "ar": "استبدلت المقاس من غير أي تعقيد، وخدمة العملاء ردّت بسرعة.",
+          "en": "I exchanged the size with no hassle, and customer service replied quickly."
+        },
+        "name": {
+          "ar": "اسم العميل",
+          "en": "Customer name"
+        }
+      }
+    ]
+  },
+  "contact": {
+    "phone": "+20 100 000 0000",
+    "whatsapp": "201000000000",
+    "email": "info@vintorostore.com",
+    "address": {
+      "ar": "القاهرة، مصر",
+      "en": "Cairo, Egypt"
+    },
+    "hours": {
+      "ar": "مواعيد الرد: يوميًا من 11 الصبح لـ 11 بالليل",
+      "en": "Response hours: daily from 11 AM to 11 PM"
+    },
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  }
+},
 };
