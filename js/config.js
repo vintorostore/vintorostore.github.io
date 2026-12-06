@@ -13,6 +13,18 @@ const CONFIG = {
   // شكل الكلمة المميّزة (*كلمة*) في العناوين، وشكل كود الخصم
   HIGHLIGHT: { hero: "<span class=\"silver-text\">$1</span>", banner: "$1", code: "<span class=\"code\">$1</span>" },
   // النصوص الأصلية للموقع — لوحة التحكم ← محتوى الموقع بتبدأ منها
+  // دليل المقاسات الافتراضي (لو القسم مالوش دليل في لوحة التحكم). h = الطول سم، w = الوزن كجم
+  SIZE_CHART: {
+    note: { ar: "مقاسات القطعة بالسنتيمتر", en: "Garment measurements in cm" },
+    cols: [{ ar: "عرض الصدر", en: "Chest width" }, { ar: "الطول", en: "Length" }],
+    rows: [
+      { size: "S",   vals: ["52", "70"], h: [165, 172], w: [55, 65] },
+      { size: "M",   vals: ["55", "72"], h: [170, 177], w: [65, 75] },
+      { size: "L",   vals: ["58", "74"], h: [175, 182], w: [75, 85] },
+      { size: "XL",  vals: ["61", "76"], h: [178, 186], w: [85, 95] },
+      { size: "XXL", vals: ["64", "78"], h: [180, 192], w: [95, 110] },
+    ],
+  },
   CONTENT_DEFAULTS: {
   "announce": {
     "show": true,
